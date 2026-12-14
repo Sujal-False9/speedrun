@@ -1,0 +1,40 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Raycast Rune — Windows launcher</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="demo.js"></script>
+</head>
+<body>
+  <header id="top">
+    <a class="brand" href="#top"><img alt="" src="../../raycast-clone/public/brand/raycast-logo-light.svg">Raycast <span>Rune</span></a>
+    <nav><a href="#launcher">Try it</a><a href="#keys">Shortcuts</a></nav>
+    <a class="small" download href="../dist/Raycast-Rune-0.0.13-windows-x64.msi">Download <span>↓</span></a>
+  </header>
+  <main>
+    <div class="stage" aria-hidden="true"><canvas></canvas></div>
+    <section class="intro">
+      <h1>Windows at your<br>fingertips.</h1>
+      <p>Launch apps, find files, and capture ideas.<br>All from one keyboard shortcut.</p>
+      <a class="primary" download href="../dist/Raycast-Rune-0.0.13-windows-x64.msi"><i></i>Download for Windows</a>
+      <div class="version">v0.0.13 &nbsp;·&nbsp; Windows x64 &nbsp;·&nbsp; 15.5 MB</div>
+    </section>
+    <section id="launcher" aria-label="Interactive launcher demo">
+      <div class="search"><span aria-hidden="true"></span><input aria-label="Search demo commands" placeholder="Search for commands…" autocomplete="off" spellcheck="false"><kbd>Alt</kbd><kbd>Space</kbd></div>
+      <div id="results"></div>
+      <div class="status"><img alt="" src="../../raycast-clone/public/brand/raycast-logo-light.svg">Rune demo <button id="action">Open command <kbd>↵</kbd></button></div>
+    </section>
+    <section id="keys">
+      <h2>Keyboard shortcuts</h2>
+      <p>Keep your hands on the keyboard.</p>
+      <div>Open the launcher <span><kbd>Alt</kbd> <kbd>Space</kbd></span></div>
+      <div>Toggle the dock <span><kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>D</kbd></span></div>
+      <div>Move through results <span><kbd>↑</kbd> <kbd>↓</kbd></span></div>
+      <div>Open the selection <kbd>Enter</kbd></div>
+    </section>
+  </main>
+  <footer><span>Raycast Rune · Independent Windows build</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

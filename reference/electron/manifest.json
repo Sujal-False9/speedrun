@@ -1,0 +1,1142 @@
+{
+    "launcher-root-empty-dark.png":  {
+                                         "shot":  "launcher-root-empty",
+                                         "theme":  "dark",
+                                         "width":  1596,
+                                         "height":  1044,
+                                         "seed":  "none",
+                                         "showcaseSeeded":  false,
+                                         "env":  {
+
+                                                 },
+                                         "desc":  "Empty query: Suggestions section with the 5 default commands (no favourites, no usage).",
+                                         "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                     },
+    "launcher-search-apps-dark.png":  {
+                                          "shot":  "launcher-search-apps",
+                                          "theme":  "dark",
+                                          "width":  1596,
+                                          "height":  1044,
+                                          "seed":  "none",
+                                          "showcaseSeeded":  false,
+                                          "env":  {
+                                                      "LAUNCHER_QUERY":  "microsoft edge",
+                                                      "LAUNCHER_JS":  "\u003cwork\u003e\\files\\wait-apps.js"
+                                                  },
+                                          "desc":  "Query \"microsoft edge\": the installed Microsoft Edge app row (the app list comes from the capture machine, not demo data), Search Google / Files / Emoji fallbacks.",
+                                          "log":  "[review] launcher js: 163 | [review] apps=163 files=70 clips=8 hotkey=null"
+                                      },
+    "launcher-calculator-dark.png":  {
+                                         "shot":  "launcher-calculator",
+                                         "theme":  "dark",
+                                         "width":  1596,
+                                         "height":  1044,
+                                         "seed":  "none",
+                                         "showcaseSeeded":  false,
+                                         "env":  {
+                                                     "LAUNCHER_QUERY":  "128 * (4.5 + 3)"
+                                                 },
+                                         "desc":  "Query \"128 * (4.5 + 3)\": Calculator card (expression -\u003e 960).",
+                                         "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                     },
+    "launcher-search-files-dark.png":  {
+                                           "shot":  "launcher-search-files",
+                                           "theme":  "dark",
+                                           "width":  1596,
+                                           "height":  1044,
+                                           "seed":  "none",
+                                           "showcaseSeeded":  false,
+                                           "env":  {
+                                                       "LAUNCHER_QUERY":  "report"
+                                                   },
+                                           "desc":  "Query \"report\": Files section from the demo files (see Demo data) under the root results.",
+                                           "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                       },
+    "launcher-clipboard-dark.png":  {
+                                        "shot":  "launcher-clipboard",
+                                        "theme":  "dark",
+                                        "width":  1596,
+                                        "height":  1044,
+                                        "seed":  "none",
+                                        "showcaseSeeded":  false,
+                                        "env":  {
+                                                    "LAUNCHER_VIEW":  "clipboard"
+                                                },
+                                        "desc":  "Clipboard History view, 8 seeded clips, first selected, detail pane with Information.",
+                                        "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                    },
+    "launcher-root-favorites-dark.png":  {
+                                             "shot":  "launcher-root-favorites",
+                                             "theme":  "dark",
+                                             "width":  1596,
+                                             "height":  1044,
+                                             "seed":  "none",
+                                             "showcaseSeeded":  false,
+                                             "env":  {
+                                                         "LAUNCHER_JS":  "\u003cwork\u003e\\files\\favorites.js"
+                                                     },
+                                             "desc":  "Two favourites added with Ctrl+F (Productivity Dock, Raycast Notes), then query cleared: Favorites + Suggestions.",
+                                             "log":  "[review] launcher js: 2 | [review] apps=163 files=70 clips=8 hotkey=null"
+                                         },
+    "launcher-search-windows-dark.png":  {
+                                             "shot":  "launcher-search-windows",
+                                             "theme":  "dark",
+                                             "width":  1596,
+                                             "height":  1044,
+                                             "seed":  "none",
+                                             "showcaseSeeded":  false,
+                                             "env":  {
+                                                         "LAUNCHER_QUERY":  "half"
+                                                     },
+                                             "desc":  "Query \"half\": Window Management commands (Left Half, Right Half, Top Half, Bottom Half) with their layout icons.",
+                                             "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                         },
+    "launcher-clipboard-actions-dark.png":  {
+                                                "shot":  "launcher-clipboard-actions",
+                                                "theme":  "dark",
+                                                "width":  1596,
+                                                "height":  1044,
+                                                "seed":  "none",
+                                                "showcaseSeeded":  false,
+                                                "env":  {
+                                                            "LAUNCHER_JS":  "\u003cwork\u003e\\files\\actions-clipboard.js",
+                                                            "LAUNCHER_VIEW":  "clipboard"
+                                                        },
+                                                "desc":  "Clipboard History with the Action Panel open (Ctrl+K dispatched on the search field).",
+                                                "log":  "[review] launcher js: 5 | [review] apps=163 files=70 clips=8 hotkey=null"
+                                            },
+    "launcher-actions-root-dark.png":  {
+                                           "shot":  "launcher-actions-root",
+                                           "theme":  "dark",
+                                           "width":  1596,
+                                           "height":  1044,
+                                           "seed":  "none",
+                                           "showcaseSeeded":  false,
+                                           "env":  {
+                                                       "LAUNCHER_JS":  "\u003cwork\u003e\\files\\actions-root.js"
+                                                   },
+                                           "desc":  "Query \"raycast notes\" typed, Action Panel open on the Raycast Notes command.",
+                                           "log":  "[review] launcher js: 2 | [review] apps=163 files=70 clips=8 hotkey=null"
+                                       },
+    "launcher-emoji-dark.png":  {
+                                    "shot":  "launcher-emoji",
+                                    "theme":  "dark",
+                                    "width":  1596,
+                                    "height":  1044,
+                                    "seed":  "none",
+                                    "showcaseSeeded":  false,
+                                    "env":  {
+                                                "LAUNCHER_VIEW":  "emoji"
+                                            },
+                                    "desc":  "Search Emoji \u0026 Symbols, empty query, first cell selected.",
+                                    "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                },
+    "launcher-emoji-search-dark.png":  {
+                                           "shot":  "launcher-emoji-search",
+                                           "theme":  "dark",
+                                           "width":  1596,
+                                           "height":  1044,
+                                           "seed":  "none",
+                                           "showcaseSeeded":  false,
+                                           "env":  {
+                                                       "LAUNCHER_QUERY":  "party",
+                                                       "LAUNCHER_VIEW":  "emoji"
+                                                   },
+                                           "desc":  "Search Emoji \u0026 Symbols, query \"party\".",
+                                           "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                       },
+    "launcher-files-dark.png":  {
+                                    "shot":  "launcher-files",
+                                    "theme":  "dark",
+                                    "width":  1596,
+                                    "height":  1044,
+                                    "seed":  "none",
+                                    "showcaseSeeded":  false,
+                                    "env":  {
+                                                "LAUNCHER_QUERY":  "report",
+                                                "LAUNCHER_VIEW":  "files"
+                                            },
+                                    "desc":  "Search Files view, query \"report\": list plus detail pane (Name, Where, Kind, Size, Modified).",
+                                    "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                },
+    "launcher-files-empty-dark.png":  {
+                                          "shot":  "launcher-files-empty",
+                                          "theme":  "dark",
+                                          "width":  1596,
+                                          "height":  1044,
+                                          "seed":  "none",
+                                          "showcaseSeeded":  false,
+                                          "env":  {
+                                                      "LAUNCHER_VIEW":  "files"
+                                                  },
+                                          "desc":  "Search Files view, empty state (\"Search your files\").",
+                                          "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                      },
+    "launcher-notes-dark.png":  {
+                                    "shot":  "launcher-notes",
+                                    "theme":  "dark",
+                                    "width":  1596,
+                                    "height":  1044,
+                                    "seed":  "none",
+                                    "showcaseSeeded":  true,
+                                    "env":  {
+                                                "LAUNCHER_VIEW":  "notes"
+                                            },
+                                    "desc":  "Search Notes view: Pinned (Weekly planning) + Notes (Product launch plan, Design sync, Reading list, Grocery list; the deleted note is hidden), preview of the selected note in the detail pane.",
+                                    "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                },
+    "launcher-focus-start-dark.png":  {
+                                          "shot":  "launcher-focus-start",
+                                          "theme":  "dark",
+                                          "width":  1596,
+                                          "height":  1044,
+                                          "seed":  "none",
+                                          "showcaseSeeded":  false,
+                                          "env":  {
+                                                      "LAUNCHER_VIEW":  "focus-start"
+                                                  },
+                                          "desc":  "Start Focus Session form from lastSetup: goal, 25 minutes, Block mode, items Social Media + Distractions + news.ycombinator.com.",
+                                          "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                      },
+    "launcher-focus-edit-dark.png":  {
+                                         "shot":  "launcher-focus-edit",
+                                         "theme":  "dark",
+                                         "width":  1596,
+                                         "height":  1044,
+                                         "seed":  "running",
+                                         "showcaseSeeded":  false,
+                                         "env":  {
+                                                     "LAUNCHER_VIEW":  "focus-edit"
+                                                 },
+                                         "desc":  "Edit Focus Session with a running session (6m30s focused, goal \"Write the quarterly report\").",
+                                         "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                     },
+    "launcher-focus-pause-dark.png":  {
+                                          "shot":  "launcher-focus-pause",
+                                          "theme":  "dark",
+                                          "width":  1596,
+                                          "height":  1044,
+                                          "seed":  "running",
+                                          "showcaseSeeded":  false,
+                                          "env":  {
+                                                      "LAUNCHER_VIEW":  "focus-pause"
+                                                  },
+                                          "desc":  "Pause Focus Session: Take a Break list (5/10/15/30 minutes, 1 hour, Until I Resume).",
+                                          "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                      },
+    "launcher-focus-categories-dark.png":  {
+                                               "shot":  "launcher-focus-categories",
+                                               "theme":  "dark",
+                                               "width":  1596,
+                                               "height":  1044,
+                                               "seed":  "none",
+                                               "showcaseSeeded":  false,
+                                               "env":  {
+                                                           "LAUNCHER_VIEW":  "focus-categories"
+                                                       },
+                                               "desc":  "Search Focus Categories: 1 custom (Distractions) + 6 built-in, detail pane.",
+                                               "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                           },
+    "launcher-focus-category-new-dark.png":  {
+                                                 "shot":  "launcher-focus-category-new",
+                                                 "theme":  "dark",
+                                                 "width":  1596,
+                                                 "height":  1044,
+                                                 "seed":  "none",
+                                                 "showcaseSeeded":  false,
+                                                 "env":  {
+                                                             "LAUNCHER_VIEW":  "focus-category"
+                                                         },
+                                                 "desc":  "Create Focus Category form, empty.",
+                                                 "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                             },
+    "dock-empty-dark.png":  {
+                                "shot":  "dock-empty",
+                                "theme":  "dark",
+                                "width":  2880,
+                                "height":  1800,
+                                "seed":  "none",
+                                "showcaseSeeded":  false,
+                                "env":  {
+                                            "LAUNCHER_CAPTURE":  "dock",
+                                            "RC_PRECAPTURE_JS_DOCK":  "\u003cwork\u003e\\files\\dock-empty.js"
+                                        },
+                                "desc":  "Dock overlay, no widget open: dimmed screen + dock bar.",
+                                "log":  "[rc-hook] precapture DOCK: 0 | [review] dock hotkey: null widgets open: 0"
+                            },
+    "dock-focus-idle-dark.png":  {
+                                     "shot":  "dock-focus-idle",
+                                     "theme":  "dark",
+                                     "width":  2880,
+                                     "height":  1800,
+                                     "seed":  "none",
+                                     "showcaseSeeded":  false,
+                                     "env":  {
+                                                 "LAUNCHER_CAPTURE":  "dock",
+                                                 "RC_PRECAPTURE_JS_DOCK":  "\u003cwork\u003e\\files\\dock-focus.js"
+                                             },
+                                     "desc":  "Focus widget open, no session (goal field, 25m/50m/90m chips, Start, More options).",
+                                     "log":  "[rc-hook] precapture DOCK: 1 | [review] dock hotkey: null widgets open: 1"
+                                 },
+    "dock-focus-running-dark.png":  {
+                                        "shot":  "dock-focus-running",
+                                        "theme":  "dark",
+                                        "width":  2880,
+                                        "height":  1800,
+                                        "seed":  "running",
+                                        "showcaseSeeded":  false,
+                                        "env":  {
+                                                    "LAUNCHER_CAPTURE":  "dock",
+                                                    "RC_PRECAPTURE_JS_DOCK":  "\u003cwork\u003e\\files\\dock-focus.js"
+                                                },
+                                        "desc":  "Focus widget open with a running session (timer ~18:xx counting down, progress bar).",
+                                        "log":  "[rc-hook] precapture DOCK: 1 | [review] dock hotkey: null widgets open: 1"
+                                    },
+    "dock-clipboard-dark.png":  {
+                                    "shot":  "dock-clipboard",
+                                    "theme":  "dark",
+                                    "width":  2880,
+                                    "height":  1800,
+                                    "seed":  "none",
+                                    "showcaseSeeded":  false,
+                                    "env":  {
+                                                "LAUNCHER_CAPTURE":  "dock",
+                                                "RC_PRECAPTURE_JS_DOCK":  "\u003cwork\u003e\\files\\dock-clipboard.js"
+                                            },
+                                    "desc":  "Clipboard widget open (Ctrl+Shift+V), 8 seeded clips.",
+                                    "log":  "[rc-hook] precapture DOCK: 1 | [review] dock hotkey: null widgets open: 1"
+                                },
+    "dock-both-dark.png":  {
+                               "shot":  "dock-both",
+                               "theme":  "dark",
+                               "width":  2880,
+                               "height":  1800,
+                               "seed":  "running",
+                               "showcaseSeeded":  false,
+                               "env":  {
+                                           "LAUNCHER_CAPTURE":  "dock",
+                                           "RC_PRECAPTURE_JS_DOCK":  "\u003cwork\u003e\\files\\dock-both.js"
+                                       },
+                               "desc":  "Focus (running) and Clipboard widgets open together.",
+                               "log":  "[rc-hook] precapture DOCK: 2 | [review] dock hotkey: null widgets open: 2"
+                           },
+    "dock-pinned-dark.png":  {
+                                 "shot":  "dock-pinned",
+                                 "theme":  "dark",
+                                 "width":  2880,
+                                 "height":  1800,
+                                 "seed":  "running",
+                                 "showcaseSeeded":  false,
+                                 "env":  {
+                                             "LAUNCHER_CAPTURE":  "dock-pin"
+                                         },
+                                 "desc":  "After dock-pin: overlay closed, only the pinned Focus widget (running) remains; transparent background.",
+                                 "log":  "[review] dock-pin: {\"opened\":1,\"windowVisible\":true,\"widgets\":\"Focus\",\"bar\":false,\"dimmed\":\"rgba(0, 0, 0, 0)\",\"afterUnpinVisible\":false}"
+                             },
+    "focusbar-running-dark.png":  {
+                                      "shot":  "focusbar-running",
+                                      "theme":  "dark",
+                                      "width":  760,
+                                      "height":  520,
+                                      "seed":  "running",
+                                      "showcaseSeeded":  false,
+                                      "env":  {
+                                                  "LAUNCHER_CAPTURE":  "focusbar"
+                                              },
+                                      "desc":  "Focus Bar at rest, running session (timer ~18:xx, goal, progress fill).",
+                                      "log":  "[review] focus state: \"Write the quarterly report ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â· 18:25 left\""
+                                  },
+    "focusbar-hover-dark.png":  {
+                                    "shot":  "focusbar-hover",
+                                    "theme":  "dark",
+                                    "width":  760,
+                                    "height":  520,
+                                    "seed":  "running",
+                                    "showcaseSeeded":  false,
+                                    "env":  {
+                                                "LAUNCHER_CAPTURE":  "focusbar",
+                                                "LAUNCHER_HOVER":  "1"
+                                            },
+                                    "desc":  "Focus Bar hovered: Pause / Complete / More buttons and drag grip.",
+                                    "log":  "[review] focus state: \"Write the quarterly report ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â· 18:25 left\""
+                                },
+    "focusbar-paused-dark.png":  {
+                                     "shot":  "focusbar-paused",
+                                     "theme":  "dark",
+                                     "width":  760,
+                                     "height":  520,
+                                     "seed":  "paused",
+                                     "showcaseSeeded":  false,
+                                     "env":  {
+                                                 "LAUNCHER_CAPTURE":  "focusbar"
+                                             },
+                                     "desc":  "Focus Bar, paused session (static 18:30, \"Write the quarterly report - Paused\").",
+                                     "log":  "[review] focus state: \"Focus paused ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â· Write the quarterly report\""
+                                 },
+    "blocked-website-dark.png":  {
+                                     "shot":  "blocked-website",
+                                     "theme":  "dark",
+                                     "width":  2880,
+                                     "height":  1800,
+                                     "seed":  "none",
+                                     "showcaseSeeded":  false,
+                                     "env":  {
+                                                 "RC_REDIRECT":  "blocked"
+                                             },
+                                     "desc":  "Blocked screen: \"youtube.com has been blocked by Raycast Focus.\", goal line, Close Tab / Snooze for 3 minutes / Pause Session.",
+                                     "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                 },
+    "notes-editor-top-dark.png":  {
+                                      "shot":  "notes-editor-top",
+                                      "theme":  "dark",
+                                      "width":  920,
+                                      "height":  1040,
+                                      "seed":  "none",
+                                      "showcaseSeeded":  false,
+                                      "env":  {
+                                                  "LAUNCHER_NOTES_MD":  "\u003cwork\u003e\\files\\showcase.md",
+                                                  "LAUNCHER_NOTES_JS":  "\u003cwork\u003e\\files\\notes-top.js"
+                                              },
+                                      "desc":  "Showcase note scrolled to top: H1, paragraph with bold/italic/strike/code/link, H2, bullet list with nested item, H3, ordered list. Format bar at the bottom.",
+                                      "log":  "[review] js: 861"
+                                  },
+    "notes-editor-blocks-dark.png":  {
+                                         "shot":  "notes-editor-blocks",
+                                         "theme":  "dark",
+                                         "width":  920,
+                                         "height":  1040,
+                                         "seed":  "none",
+                                         "showcaseSeeded":  false,
+                                         "env":  {
+                                                     "LAUNCHER_NOTES_MD":  "\u003cwork\u003e\\files\\showcase.md",
+                                                     "LAUNCHER_NOTES_JS":  "\u003cwork\u003e\\files\\notes-blocks.js"
+                                                 },
+                                         "desc":  "Showcase note scrolled to the blockquote: task list (1 done), blockquote, code block.",
+                                         "log":  "[review] js: true"
+                                     },
+    "notes-editor-image-dark.png":  {
+                                        "shot":  "notes-editor-image",
+                                        "theme":  "dark",
+                                        "width":  920,
+                                        "height":  1040,
+                                        "seed":  "none",
+                                        "showcaseSeeded":  false,
+                                        "env":  {
+                                                    "LAUNCHER_NOTES_MD":  "\u003cwork\u003e\\files\\showcase.md",
+                                                    "LAUNCHER_NOTES_JS":  "\u003cwork\u003e\\files\\notes-image.js"
+                                                },
+                                        "desc":  "Showcase note scrolled to the image (720x400 generated PNG) and closing paragraph.",
+                                        "log":  "[review] js: true"
+                                    },
+    "notes-format-text-menu-dark.png":  {
+                                            "shot":  "notes-format-text-menu",
+                                            "theme":  "dark",
+                                            "width":  920,
+                                            "height":  1040,
+                                            "seed":  "none",
+                                            "showcaseSeeded":  false,
+                                            "env":  {
+                                                        "LAUNCHER_NOTES_MD":  "\u003cwork\u003e\\files\\showcase.md",
+                                                        "LAUNCHER_NOTES_STEPS":  "\u003cwork\u003e\\files\\steps-fb-text.json"
+                                                    },
+                                            "desc":  "First line (heading) selected with Ctrl+Home, Shift+End; Text Style dropdown open.",
+                                            "log":  "[review] steps: [null]"
+                                        },
+    "notes-selection-dark.png":  {
+                                     "shot":  "notes-selection",
+                                     "theme":  "dark",
+                                     "width":  920,
+                                     "height":  1040,
+                                     "seed":  "none",
+                                     "showcaseSeeded":  false,
+                                     "env":  {
+                                                 "LAUNCHER_NOTES_MD":  "\u003cwork\u003e\\files\\showcase.md",
+                                                 "LAUNCHER_NOTES_STEPS":  "\u003cwork\u003e\\files\\steps-select.json"
+                                             },
+                                     "desc":  "First line (H1) selected; format bar shows the Heading button active.",
+                                     "log":  "[review] steps: []"
+                                 },
+    "focusbar-menu-dark.png":  {
+                                   "shot":  "focusbar-menu",
+                                   "theme":  "dark",
+                                   "width":  760,
+                                   "height":  520,
+                                   "seed":  "running",
+                                   "showcaseSeeded":  false,
+                                   "env":  {
+                                               "LAUNCHER_HOVER":  "1",
+                                               "RC_PRECAPTURE_JS_FOCUSBAR":  "\u003cwork\u003e\\files\\focusbar-menu.js",
+                                               "LAUNCHER_CAPTURE":  "focusbar"
+                                           },
+                                   "desc":  "Focus Bar with the More menu open (Edit Session, Take a Break, Restart, Move to Taskbar, Cancel).",
+                                   "log":  "[rc-hook] precapture FOCUSBAR: 5 | [review] focus state: \"Write the quarterly report ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â· 18:23 left\""
+                               },
+    "notes-browse-dark.png":  {
+                                  "shot":  "notes-browse",
+                                  "theme":  "dark",
+                                  "width":  920,
+                                  "height":  1040,
+                                  "seed":  "none",
+                                  "showcaseSeeded":  false,
+                                  "env":  {
+                                              "LAUNCHER_NOTES_MD":  "\u003cwork\u003e\\files\\showcase.md",
+                                              "LAUNCHER_NOTES_STEPS":  "\u003cwork\u003e\\files\\steps-browse.json"
+                                          },
+                                  "desc":  "Browse Notes (Ctrl+P): Pinned, Notes (current marked), Recently Deleted.",
+                                  "log":  "[review] steps: []"
+                              },
+    "notes-actions-dark.png":  {
+                                   "shot":  "notes-actions",
+                                   "theme":  "dark",
+                                   "width":  920,
+                                   "height":  1040,
+                                   "seed":  "none",
+                                   "showcaseSeeded":  false,
+                                   "env":  {
+                                               "LAUNCHER_NOTES_MD":  "\u003cwork\u003e\\files\\showcase.md",
+                                               "LAUNCHER_NOTES_STEPS":  "\u003cwork\u003e\\files\\steps-actions.json"
+                                           },
+                                   "desc":  "Notes Action Panel (Ctrl+K).",
+                                   "log":  "[review] steps: []"
+                               },
+    "notes-slash-menu-dark.png":  {
+                                      "shot":  "notes-slash-menu",
+                                      "theme":  "dark",
+                                      "width":  920,
+                                      "height":  1040,
+                                      "seed":  "none",
+                                      "showcaseSeeded":  false,
+                                      "env":  {
+                                                  "LAUNCHER_NOTES_MD":  "\u003cwork\u003e\\files\\showcase.md",
+                                                  "LAUNCHER_NOTES_STEPS":  "\u003cwork\u003e\\files\\steps-slash.json"
+                                              },
+                                      "desc":  "Slash menu open after typing Enter then \"/\" at the end of the note (all items).",
+                                      "log":  "[review] steps: []"
+                                  },
+    "notes-slash-filtered-dark.png":  {
+                                          "shot":  "notes-slash-filtered",
+                                          "theme":  "dark",
+                                          "width":  920,
+                                          "height":  1040,
+                                          "seed":  "none",
+                                          "showcaseSeeded":  false,
+                                          "env":  {
+                                                      "LAUNCHER_NOTES_MD":  "\u003cwork\u003e\\files\\showcase.md",
+                                                      "LAUNCHER_NOTES_STEPS":  "\u003cwork\u003e\\files\\steps-slash-filter.json"
+                                                  },
+                                          "desc":  "Slash menu after typing \"/co\" (filtered).",
+                                          "log":  "[review] steps: []"
+                                      },
+    "notes-emoji-suggest-dark.png":  {
+                                         "shot":  "notes-emoji-suggest",
+                                         "theme":  "dark",
+                                         "width":  920,
+                                         "height":  1040,
+                                         "seed":  "none",
+                                         "showcaseSeeded":  false,
+                                         "env":  {
+                                                     "LAUNCHER_NOTES_MD":  "\u003cwork\u003e\\files\\showcase.md",
+                                                     "LAUNCHER_NOTES_STEPS":  "\u003cwork\u003e\\files\\steps-emoji.json"
+                                                 },
+                                         "desc":  "Inline emoji picker after typing Enter then \":smi\".",
+                                         "log":  "[review] steps: []"
+                                     },
+    "notes-format-heading-menu-dark.png":  {
+                                               "shot":  "notes-format-heading-menu",
+                                               "theme":  "dark",
+                                               "width":  920,
+                                               "height":  1040,
+                                               "seed":  "none",
+                                               "showcaseSeeded":  false,
+                                               "env":  {
+                                                           "LAUNCHER_NOTES_MD":  "\u003cwork\u003e\\files\\showcase.md",
+                                                           "LAUNCHER_NOTES_STEPS":  "\u003cwork\u003e\\files\\steps-fb-heading.json"
+                                                       },
+                                               "desc":  "Format bar, Heading dropdown open (caret in the closing paragraph).",
+                                               "log":  "[review] steps: [null]"
+                                           },
+    "notes-format-list-menu-dark.png":  {
+                                            "shot":  "notes-format-list-menu",
+                                            "theme":  "dark",
+                                            "width":  920,
+                                            "height":  1040,
+                                            "seed":  "none",
+                                            "showcaseSeeded":  false,
+                                            "env":  {
+                                                        "LAUNCHER_NOTES_MD":  "\u003cwork\u003e\\files\\showcase.md",
+                                                        "LAUNCHER_NOTES_STEPS":  "\u003cwork\u003e\\files\\steps-fb-list.json"
+                                                    },
+                                            "desc":  "Format bar, Lists dropdown open.",
+                                            "log":  "[review] steps: [null]"
+                                        },
+    "launcher-root-empty-light.png":  {
+                                          "shot":  "launcher-root-empty",
+                                          "theme":  "light",
+                                          "width":  1596,
+                                          "height":  1044,
+                                          "seed":  "none",
+                                          "showcaseSeeded":  false,
+                                          "env":  {
+
+                                                  },
+                                          "desc":  "Empty query: Suggestions section with the 5 default commands (no favourites, no usage).",
+                                          "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                      },
+    "launcher-root-favorites-light.png":  {
+                                              "shot":  "launcher-root-favorites",
+                                              "theme":  "light",
+                                              "width":  1596,
+                                              "height":  1044,
+                                              "seed":  "none",
+                                              "showcaseSeeded":  false,
+                                              "env":  {
+                                                          "LAUNCHER_JS":  "\u003cwork\u003e\\files\\favorites.js"
+                                                      },
+                                              "desc":  "Two favourites added with Ctrl+F (Productivity Dock, Raycast Notes), then query cleared: Favorites + Suggestions.",
+                                              "log":  "[review] launcher js: 2 | [review] apps=163 files=70 clips=8 hotkey=null"
+                                          },
+    "launcher-search-apps-light.png":  {
+                                           "shot":  "launcher-search-apps",
+                                           "theme":  "light",
+                                           "width":  1596,
+                                           "height":  1044,
+                                           "seed":  "none",
+                                           "showcaseSeeded":  false,
+                                           "env":  {
+                                                       "LAUNCHER_QUERY":  "microsoft edge",
+                                                       "LAUNCHER_JS":  "\u003cwork\u003e\\files\\wait-apps.js"
+                                                   },
+                                           "desc":  "Query \"microsoft edge\": the installed Microsoft Edge app row (the app list comes from the capture machine, not demo data), Search Google / Files / Emoji fallbacks.",
+                                           "log":  "[review] launcher js: 163 | [review] apps=163 files=70 clips=8 hotkey=null"
+                                       },
+    "launcher-search-windows-light.png":  {
+                                              "shot":  "launcher-search-windows",
+                                              "theme":  "light",
+                                              "width":  1596,
+                                              "height":  1044,
+                                              "seed":  "none",
+                                              "showcaseSeeded":  false,
+                                              "env":  {
+                                                          "LAUNCHER_QUERY":  "half"
+                                                      },
+                                              "desc":  "Query \"half\": Window Management commands (Left Half, Right Half, Top Half, Bottom Half) with their layout icons.",
+                                              "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                          },
+    "launcher-calculator-light.png":  {
+                                          "shot":  "launcher-calculator",
+                                          "theme":  "light",
+                                          "width":  1596,
+                                          "height":  1044,
+                                          "seed":  "none",
+                                          "showcaseSeeded":  false,
+                                          "env":  {
+                                                      "LAUNCHER_QUERY":  "128 * (4.5 + 3)"
+                                                  },
+                                          "desc":  "Query \"128 * (4.5 + 3)\": Calculator card (expression -\u003e 960).",
+                                          "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                      },
+    "launcher-search-files-light.png":  {
+                                            "shot":  "launcher-search-files",
+                                            "theme":  "light",
+                                            "width":  1596,
+                                            "height":  1044,
+                                            "seed":  "none",
+                                            "showcaseSeeded":  false,
+                                            "env":  {
+                                                        "LAUNCHER_QUERY":  "report"
+                                                    },
+                                            "desc":  "Query \"report\": Files section from the demo files (see Demo data) under the root results.",
+                                            "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                        },
+    "launcher-clipboard-light.png":  {
+                                         "shot":  "launcher-clipboard",
+                                         "theme":  "light",
+                                         "width":  1596,
+                                         "height":  1044,
+                                         "seed":  "none",
+                                         "showcaseSeeded":  false,
+                                         "env":  {
+                                                     "LAUNCHER_VIEW":  "clipboard"
+                                                 },
+                                         "desc":  "Clipboard History view, 8 seeded clips, first selected, detail pane with Information.",
+                                         "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                     },
+    "launcher-clipboard-actions-light.png":  {
+                                                 "shot":  "launcher-clipboard-actions",
+                                                 "theme":  "light",
+                                                 "width":  1596,
+                                                 "height":  1044,
+                                                 "seed":  "none",
+                                                 "showcaseSeeded":  false,
+                                                 "env":  {
+                                                             "LAUNCHER_JS":  "\u003cwork\u003e\\files\\actions-clipboard.js",
+                                                             "LAUNCHER_VIEW":  "clipboard"
+                                                         },
+                                                 "desc":  "Clipboard History with the Action Panel open (Ctrl+K dispatched on the search field).",
+                                                 "log":  "[review] launcher js: 5 | [review] apps=163 files=70 clips=8 hotkey=null"
+                                             },
+    "launcher-actions-root-light.png":  {
+                                            "shot":  "launcher-actions-root",
+                                            "theme":  "light",
+                                            "width":  1596,
+                                            "height":  1044,
+                                            "seed":  "none",
+                                            "showcaseSeeded":  false,
+                                            "env":  {
+                                                        "LAUNCHER_JS":  "\u003cwork\u003e\\files\\actions-root.js"
+                                                    },
+                                            "desc":  "Query \"raycast notes\" typed, Action Panel open on the Raycast Notes command.",
+                                            "log":  "[review] launcher js: 2 | [review] apps=163 files=70 clips=8 hotkey=null"
+                                        },
+    "launcher-emoji-light.png":  {
+                                     "shot":  "launcher-emoji",
+                                     "theme":  "light",
+                                     "width":  1596,
+                                     "height":  1044,
+                                     "seed":  "none",
+                                     "showcaseSeeded":  false,
+                                     "env":  {
+                                                 "LAUNCHER_VIEW":  "emoji"
+                                             },
+                                     "desc":  "Search Emoji \u0026 Symbols, empty query, first cell selected.",
+                                     "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                 },
+    "launcher-emoji-search-light.png":  {
+                                            "shot":  "launcher-emoji-search",
+                                            "theme":  "light",
+                                            "width":  1596,
+                                            "height":  1044,
+                                            "seed":  "none",
+                                            "showcaseSeeded":  false,
+                                            "env":  {
+                                                        "LAUNCHER_QUERY":  "party",
+                                                        "LAUNCHER_VIEW":  "emoji"
+                                                    },
+                                            "desc":  "Search Emoji \u0026 Symbols, query \"party\".",
+                                            "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                        },
+    "launcher-files-light.png":  {
+                                     "shot":  "launcher-files",
+                                     "theme":  "light",
+                                     "width":  1596,
+                                     "height":  1044,
+                                     "seed":  "none",
+                                     "showcaseSeeded":  false,
+                                     "env":  {
+                                                 "LAUNCHER_QUERY":  "report",
+                                                 "LAUNCHER_VIEW":  "files"
+                                             },
+                                     "desc":  "Search Files view, query \"report\": list plus detail pane (Name, Where, Kind, Size, Modified).",
+                                     "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                 },
+    "launcher-files-empty-light.png":  {
+                                           "shot":  "launcher-files-empty",
+                                           "theme":  "light",
+                                           "width":  1596,
+                                           "height":  1044,
+                                           "seed":  "none",
+                                           "showcaseSeeded":  false,
+                                           "env":  {
+                                                       "LAUNCHER_VIEW":  "files"
+                                                   },
+                                           "desc":  "Search Files view, empty state (\"Search your files\").",
+                                           "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                       },
+    "launcher-notes-light.png":  {
+                                     "shot":  "launcher-notes",
+                                     "theme":  "light",
+                                     "width":  1596,
+                                     "height":  1044,
+                                     "seed":  "none",
+                                     "showcaseSeeded":  true,
+                                     "env":  {
+                                                 "LAUNCHER_VIEW":  "notes"
+                                             },
+                                     "desc":  "Search Notes view: Pinned (Weekly planning) + Notes (Product launch plan, Design sync, Reading list, Grocery list; the deleted note is hidden), preview of the selected note in the detail pane.",
+                                     "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                 },
+    "launcher-focus-start-light.png":  {
+                                           "shot":  "launcher-focus-start",
+                                           "theme":  "light",
+                                           "width":  1596,
+                                           "height":  1044,
+                                           "seed":  "none",
+                                           "showcaseSeeded":  false,
+                                           "env":  {
+                                                       "LAUNCHER_VIEW":  "focus-start"
+                                                   },
+                                           "desc":  "Start Focus Session form from lastSetup: goal, 25 minutes, Block mode, items Social Media + Distractions + news.ycombinator.com.",
+                                           "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                       },
+    "launcher-focus-edit-light.png":  {
+                                          "shot":  "launcher-focus-edit",
+                                          "theme":  "light",
+                                          "width":  1596,
+                                          "height":  1044,
+                                          "seed":  "running",
+                                          "showcaseSeeded":  false,
+                                          "env":  {
+                                                      "LAUNCHER_VIEW":  "focus-edit"
+                                                  },
+                                          "desc":  "Edit Focus Session with a running session (6m30s focused, goal \"Write the quarterly report\").",
+                                          "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                      },
+    "launcher-focus-pause-light.png":  {
+                                           "shot":  "launcher-focus-pause",
+                                           "theme":  "light",
+                                           "width":  1596,
+                                           "height":  1044,
+                                           "seed":  "running",
+                                           "showcaseSeeded":  false,
+                                           "env":  {
+                                                       "LAUNCHER_VIEW":  "focus-pause"
+                                                   },
+                                           "desc":  "Pause Focus Session: Take a Break list (5/10/15/30 minutes, 1 hour, Until I Resume).",
+                                           "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                       },
+    "launcher-focus-categories-light.png":  {
+                                                "shot":  "launcher-focus-categories",
+                                                "theme":  "light",
+                                                "width":  1596,
+                                                "height":  1044,
+                                                "seed":  "none",
+                                                "showcaseSeeded":  false,
+                                                "env":  {
+                                                            "LAUNCHER_VIEW":  "focus-categories"
+                                                        },
+                                                "desc":  "Search Focus Categories: 1 custom (Distractions) + 6 built-in, detail pane.",
+                                                "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                            },
+    "launcher-focus-category-new-light.png":  {
+                                                  "shot":  "launcher-focus-category-new",
+                                                  "theme":  "light",
+                                                  "width":  1596,
+                                                  "height":  1044,
+                                                  "seed":  "none",
+                                                  "showcaseSeeded":  false,
+                                                  "env":  {
+                                                              "LAUNCHER_VIEW":  "focus-category"
+                                                          },
+                                                  "desc":  "Create Focus Category form, empty.",
+                                                  "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                              },
+    "dock-empty-light.png":  {
+                                 "shot":  "dock-empty",
+                                 "theme":  "light",
+                                 "width":  2880,
+                                 "height":  1800,
+                                 "seed":  "none",
+                                 "showcaseSeeded":  false,
+                                 "env":  {
+                                             "LAUNCHER_CAPTURE":  "dock",
+                                             "RC_PRECAPTURE_JS_DOCK":  "\u003cwork\u003e\\files\\dock-empty.js"
+                                         },
+                                 "desc":  "Dock overlay, no widget open: dimmed screen + dock bar.",
+                                 "log":  "[rc-hook] precapture DOCK: 0 | [review] dock hotkey: null widgets open: 0"
+                             },
+    "dock-focus-idle-light.png":  {
+                                      "shot":  "dock-focus-idle",
+                                      "theme":  "light",
+                                      "width":  2880,
+                                      "height":  1800,
+                                      "seed":  "none",
+                                      "showcaseSeeded":  false,
+                                      "env":  {
+                                                  "LAUNCHER_CAPTURE":  "dock",
+                                                  "RC_PRECAPTURE_JS_DOCK":  "\u003cwork\u003e\\files\\dock-focus.js"
+                                              },
+                                      "desc":  "Focus widget open, no session (goal field, 25m/50m/90m chips, Start, More options).",
+                                      "log":  "[rc-hook] precapture DOCK: 1 | [review] dock hotkey: null widgets open: 1"
+                                  },
+    "dock-focus-running-light.png":  {
+                                         "shot":  "dock-focus-running",
+                                         "theme":  "light",
+                                         "width":  2880,
+                                         "height":  1800,
+                                         "seed":  "running",
+                                         "showcaseSeeded":  false,
+                                         "env":  {
+                                                     "LAUNCHER_CAPTURE":  "dock",
+                                                     "RC_PRECAPTURE_JS_DOCK":  "\u003cwork\u003e\\files\\dock-focus.js"
+                                                 },
+                                         "desc":  "Focus widget open with a running session (timer ~18:xx counting down, progress bar).",
+                                         "log":  "[rc-hook] precapture DOCK: 1 | [review] dock hotkey: null widgets open: 1"
+                                     },
+    "dock-clipboard-light.png":  {
+                                     "shot":  "dock-clipboard",
+                                     "theme":  "light",
+                                     "width":  2880,
+                                     "height":  1800,
+                                     "seed":  "none",
+                                     "showcaseSeeded":  false,
+                                     "env":  {
+                                                 "LAUNCHER_CAPTURE":  "dock",
+                                                 "RC_PRECAPTURE_JS_DOCK":  "\u003cwork\u003e\\files\\dock-clipboard.js"
+                                             },
+                                     "desc":  "Clipboard widget open (Ctrl+Shift+V), 8 seeded clips.",
+                                     "log":  "[rc-hook] precapture DOCK: 1 | [review] dock hotkey: null widgets open: 1"
+                                 },
+    "dock-both-light.png":  {
+                                "shot":  "dock-both",
+                                "theme":  "light",
+                                "width":  2880,
+                                "height":  1800,
+                                "seed":  "running",
+                                "showcaseSeeded":  false,
+                                "env":  {
+                                            "LAUNCHER_CAPTURE":  "dock",
+                                            "RC_PRECAPTURE_JS_DOCK":  "\u003cwork\u003e\\files\\dock-both.js"
+                                        },
+                                "desc":  "Focus (running) and Clipboard widgets open together.",
+                                "log":  "[rc-hook] precapture DOCK: 2 | [review] dock hotkey: null widgets open: 2"
+                            },
+    "dock-pinned-light.png":  {
+                                  "shot":  "dock-pinned",
+                                  "theme":  "light",
+                                  "width":  2880,
+                                  "height":  1800,
+                                  "seed":  "running",
+                                  "showcaseSeeded":  false,
+                                  "env":  {
+                                              "LAUNCHER_CAPTURE":  "dock-pin"
+                                          },
+                                  "desc":  "After dock-pin: overlay closed, only the pinned Focus widget (running) remains; transparent background.",
+                                  "log":  "[review] dock-pin: {\"opened\":1,\"windowVisible\":true,\"widgets\":\"Focus\",\"bar\":false,\"dimmed\":\"rgba(0, 0, 0, 0)\",\"afterUnpinVisible\":false}"
+                              },
+    "focusbar-running-light.png":  {
+                                       "shot":  "focusbar-running",
+                                       "theme":  "light",
+                                       "width":  760,
+                                       "height":  520,
+                                       "seed":  "running",
+                                       "showcaseSeeded":  false,
+                                       "env":  {
+                                                   "LAUNCHER_CAPTURE":  "focusbar"
+                                               },
+                                       "desc":  "Focus Bar at rest, running session (timer ~18:xx, goal, progress fill).",
+                                       "log":  "[review] focus state: \"Write the quarterly report Â· 18:25 left\""
+                                   },
+    "focusbar-hover-light.png":  {
+                                     "shot":  "focusbar-hover",
+                                     "theme":  "light",
+                                     "width":  760,
+                                     "height":  520,
+                                     "seed":  "running",
+                                     "showcaseSeeded":  false,
+                                     "env":  {
+                                                 "LAUNCHER_CAPTURE":  "focusbar",
+                                                 "LAUNCHER_HOVER":  "1"
+                                             },
+                                     "desc":  "Focus Bar hovered: Pause / Complete / More buttons and drag grip.",
+                                     "log":  "[review] focus state: \"Write the quarterly report Â· 18:25 left\""
+                                 },
+    "focusbar-menu-light.png":  {
+                                    "shot":  "focusbar-menu",
+                                    "theme":  "light",
+                                    "width":  760,
+                                    "height":  520,
+                                    "seed":  "running",
+                                    "showcaseSeeded":  false,
+                                    "env":  {
+                                                "LAUNCHER_HOVER":  "1",
+                                                "RC_PRECAPTURE_JS_FOCUSBAR":  "\u003cwork\u003e\\files\\focusbar-menu.js",
+                                                "LAUNCHER_CAPTURE":  "focusbar"
+                                            },
+                                    "desc":  "Focus Bar with the More menu open (Edit Session, Take a Break, Restart, Move to Taskbar, Cancel).",
+                                    "log":  "[rc-hook] precapture FOCUSBAR: 5 | [review] focus state: \"Write the quarterly report Â· 18:24 left\""
+                                },
+    "focusbar-paused-light.png":  {
+                                      "shot":  "focusbar-paused",
+                                      "theme":  "light",
+                                      "width":  760,
+                                      "height":  520,
+                                      "seed":  "paused",
+                                      "showcaseSeeded":  false,
+                                      "env":  {
+                                                  "LAUNCHER_CAPTURE":  "focusbar"
+                                              },
+                                      "desc":  "Focus Bar, paused session (static 18:30, \"Write the quarterly report - Paused\").",
+                                      "log":  "[review] focus state: \"Focus paused Â· Write the quarterly report\""
+                                  },
+    "blocked-website-light.png":  {
+                                      "shot":  "blocked-website",
+                                      "theme":  "light",
+                                      "width":  2880,
+                                      "height":  1800,
+                                      "seed":  "none",
+                                      "showcaseSeeded":  false,
+                                      "env":  {
+                                                  "RC_REDIRECT":  "blocked"
+                                              },
+                                      "desc":  "Blocked screen: \"youtube.com has been blocked by Raycast Focus.\", goal line, Close Tab / Snooze for 3 minutes / Pause Session.",
+                                      "log":  "[review] apps=163 files=70 clips=8 hotkey=null"
+                                  },
+    "notes-editor-top-light.png":  {
+                                       "shot":  "notes-editor-top",
+                                       "theme":  "light",
+                                       "width":  920,
+                                       "height":  1040,
+                                       "seed":  "none",
+                                       "showcaseSeeded":  false,
+                                       "env":  {
+                                                   "LAUNCHER_NOTES_MD":  "\u003cwork\u003e\\files\\showcase.md",
+                                                   "LAUNCHER_NOTES_JS":  "\u003cwork\u003e\\files\\notes-top.js"
+                                               },
+                                       "desc":  "Showcase note scrolled to top: H1, paragraph with bold/italic/strike/code/link, H2, bullet list with nested item, H3, ordered list. Format bar at the bottom.",
+                                       "log":  "[review] js: 861"
+                                   },
+    "notes-editor-blocks-light.png":  {
+                                          "shot":  "notes-editor-blocks",
+                                          "theme":  "light",
+                                          "width":  920,
+                                          "height":  1040,
+                                          "seed":  "none",
+                                          "showcaseSeeded":  false,
+                                          "env":  {
+                                                      "LAUNCHER_NOTES_MD":  "\u003cwork\u003e\\files\\showcase.md",
+                                                      "LAUNCHER_NOTES_JS":  "\u003cwork\u003e\\files\\notes-blocks.js"
+                                                  },
+                                          "desc":  "Showcase note scrolled to the blockquote: task list (1 done), blockquote, code block.",
+                                          "log":  "[review] js: true"
+                                      },
+    "notes-editor-image-light.png":  {
+                                         "shot":  "notes-editor-image",
+                                         "theme":  "light",
+                                         "width":  920,
+                                         "height":  1040,
+                                         "seed":  "none",
+                                         "showcaseSeeded":  false,
+                                         "env":  {
+                                                     "LAUNCHER_NOTES_MD":  "\u003cwork\u003e\\files\\showcase.md",
+                                                     "LAUNCHER_NOTES_JS":  "\u003cwork\u003e\\files\\notes-image.js"
+                                                 },
+                                         "desc":  "Showcase note scrolled to the image (720x400 generated PNG) and closing paragraph.",
+                                         "log":  "[review] js: true"
+                                     },
+    "notes-browse-light.png":  {
+                                   "shot":  "notes-browse",
+                                   "theme":  "light",
+                                   "width":  920,
+                                   "height":  1040,
+                                   "seed":  "none",
+                                   "showcaseSeeded":  false,
+                                   "env":  {
+                                               "LAUNCHER_NOTES_MD":  "\u003cwork\u003e\\files\\showcase.md",
+                                               "LAUNCHER_NOTES_STEPS":  "\u003cwork\u003e\\files\\steps-browse.json"
+                                           },
+                                   "desc":  "Browse Notes (Ctrl+P): Pinned, Notes (current marked), Recently Deleted.",
+                                   "log":  "[review] steps: []"
+                               },
+    "notes-actions-light.png":  {
+                                    "shot":  "notes-actions",
+                                    "theme":  "light",
+                                    "width":  920,
+                                    "height":  1040,
+                                    "seed":  "none",
+                                    "showcaseSeeded":  false,
+                                    "env":  {
+                                                "LAUNCHER_NOTES_MD":  "\u003cwork\u003e\\files\\showcase.md",
+                                                "LAUNCHER_NOTES_STEPS":  "\u003cwork\u003e\\files\\steps-actions.json"
+                                            },
+                                    "desc":  "Notes Action Panel (Ctrl+K).",
+                                    "log":  "[review] steps: []"
+                                },
+    "notes-slash-menu-light.png":  {
+                                       "shot":  "notes-slash-menu",
+                                       "theme":  "light",
+                                       "width":  920,
+                                       "height":  1040,
+                                       "seed":  "none",
+                                       "showcaseSeeded":  false,
+                                       "env":  {
+                                                   "LAUNCHER_NOTES_MD":  "\u003cwork\u003e\\files\\showcase.md",
+                                                   "LAUNCHER_NOTES_STEPS":  "\u003cwork\u003e\\files\\steps-slash.json"
+                                               },
+                                       "desc":  "Slash menu open after typing Enter then \"/\" at the end of the note (all items).",
+                                       "log":  "[review] steps: []"
+                                   },
+    "notes-slash-filtered-light.png":  {
+                                           "shot":  "notes-slash-filtered",
+                                           "theme":  "light",
+                                           "width":  920,
+                                           "height":  1040,
+                                           "seed":  "none",
+                                           "showcaseSeeded":  false,
+                                           "env":  {
+                                                       "LAUNCHER_NOTES_MD":  "\u003cwork\u003e\\files\\showcase.md",
+                                                       "LAUNCHER_NOTES_STEPS":  "\u003cwork\u003e\\files\\steps-slash-filter.json"
+                                                   },
+                                           "desc":  "Slash menu after typing \"/co\" (filtered).",
+                                           "log":  "[review] steps: []"
+                                       },
+    "notes-emoji-suggest-light.png":  {
+                                          "shot":  "notes-emoji-suggest",
+                                          "theme":  "light",
+                                          "width":  920,
+                                          "height":  1040,
+                                          "seed":  "none",
+                                          "showcaseSeeded":  false,
+                                          "env":  {
+                                                      "LAUNCHER_NOTES_MD":  "\u003cwork\u003e\\files\\showcase.md",
+                                                      "LAUNCHER_NOTES_STEPS":  "\u003cwork\u003e\\files\\steps-emoji.json"
+                                                  },
+                                          "desc":  "Inline emoji picker after typing Enter then \":smi\".",
+                                          "log":  "[review] steps: []"
+                                      },
+    "notes-format-heading-menu-light.png":  {
+                                                "shot":  "notes-format-heading-menu",
+                                                "theme":  "light",
+                                                "width":  920,
+                                                "height":  1040,
+                                                "seed":  "none",
+                                                "showcaseSeeded":  false,
+                                                "env":  {
+                                                            "LAUNCHER_NOTES_MD":  "\u003cwork\u003e\\files\\showcase.md",
+                                                            "LAUNCHER_NOTES_STEPS":  "\u003cwork\u003e\\files\\steps-fb-heading.json"
+                                                        },
+                                                "desc":  "Format bar, Heading dropdown open (caret in the closing paragraph).",
+                                                "log":  "[review] steps: [null]"
+                                            },
+    "notes-format-text-menu-light.png":  {
+                                             "shot":  "notes-format-text-menu",
+                                             "theme":  "light",
+                                             "width":  920,
+                                             "height":  1040,
+                                             "seed":  "none",
+                                             "showcaseSeeded":  false,
+                                             "env":  {
+                                                         "LAUNCHER_NOTES_MD":  "\u003cwork\u003e\\files\\showcase.md",
+                                                         "LAUNCHER_NOTES_STEPS":  "\u003cwork\u003e\\files\\steps-fb-text.json"
+                                                     },
+                                             "desc":  "First line (heading) selected with Ctrl+Home, Shift+End; Text Style dropdown open.",
+                                             "log":  "[review] steps: [null]"
+                                         },
+    "notes-format-list-menu-light.png":  {
+                                             "shot":  "notes-format-list-menu",
+                                             "theme":  "light",
+                                             "width":  920,
+                                             "height":  1040,
+                                             "seed":  "none",
+                                             "showcaseSeeded":  false,
+                                             "env":  {
+                                                         "LAUNCHER_NOTES_MD":  "\u003cwork\u003e\\files\\showcase.md",
+                                                         "LAUNCHER_NOTES_STEPS":  "\u003cwork\u003e\\files\\steps-fb-list.json"
+                                                     },
+                                             "desc":  "Format bar, Lists dropdown open.",
+                                             "log":  "[review] steps: [null]"
+                                         },
+    "notes-selection-light.png":  {
+                                      "shot":  "notes-selection",
+                                      "theme":  "light",
+                                      "width":  920,
+                                      "height":  1040,
+                                      "seed":  "none",
+                                      "showcaseSeeded":  false,
+                                      "env":  {
+                                                  "LAUNCHER_NOTES_MD":  "\u003cwork\u003e\\files\\showcase.md",
+                                                  "LAUNCHER_NOTES_STEPS":  "\u003cwork\u003e\\files\\steps-select.json"
+                                              },
+                                      "desc":  "First line (H1) selected; format bar shows the Heading button active.",
+                                      "log":  "[review] steps: []"
+                                  }
+}

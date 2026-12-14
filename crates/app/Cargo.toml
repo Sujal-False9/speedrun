@@ -1,0 +1,32 @@
+[package]
+name = "app"
+version = "0.0.25"
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "raycast-rune"
+path = "src/main.rs"
+
+[dependencies]
+rune = { workspace = true, features = ["keys-overlay"] }
+# System notifications (Windows toasts), same Rune revision as `rune`.
+rune-notify = { git = "https://github.com/anomalyco/rune", rev = "17d203e4f5263766a4231e181676bd3ada90186e" }
+app-core = { workspace = true }
+win32 = { workspace = true }
+focus-engine = { workspace = true }
+notes-model = { workspace = true }
+launcher = { workspace = true }
+dock = { workspace = true }
+focus-ui = { workspace = true }
+notes-ui = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+base64 = "0.22"
+percent-encoding = "2.3"
+
+# Only for `src/sys.rs` (cursor position, time-zone offset): two calls the `win32` crate does not
+# expose yet. See the report for moving them there.
+[dependencies.windows]
+workspace = true
+features = ["Win32_Foundation", "Win32_System_Time", "Win32_UI_WindowsAndMessaging"]
