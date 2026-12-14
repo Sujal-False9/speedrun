@@ -42,13 +42,21 @@ pub(super) fn start(token: &Arc<AtomicBool>) -> Result<(), String> {
     if !output.status.success() {
         return Err(error(&output));
     }
-    let value: serde_json::Value = serde_json::from_slice(&output.stdout)
-        .map_err(|_| "Hex did not report a recording. Check Hex before trying again.")?;
-    if value["changed"] == false || value["status"] == "unchanged" {
-        return Err("Hex already has a recording. Finish it in Hex first.".into());
-    }
+    started_recording(&output.stdout)?;
     *owner = Some(token.clone());
     Ok(())
+}
+
+fn started_recording(reply: &[u8]) -> Result<(), String> {
+    let invalid = "Hex did not report a recording. Check Hex before trying again.";
+    let value: serde_json::Value = serde_json::from_slice(reply).map_err(|_| invalid)?;
+    match (value["status"].as_str(), value["changed"].as_bool()) {
+        (Some("done"), Some(true)) => Ok(()),
+        (Some("done"), Some(false)) | (Some("unchanged"), _) => {
+            Err("Hex already has a recording. Finish it in Hex first.".into())
+        }
+        _ => Err(invalid.into()),
+    }
 }
 
 pub(super) fn stop(token: &Arc<AtomicBool>) -> Result<String, String> {
@@ -83,5 +91,18 @@ pub(super) fn cancel(token: &Arc<AtomicBool>) {
     {
         let _ = run(&["dictation", "cancel"]);
         *owner = None;
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::started_recording;
+
+    #[test]
+    fn only_a_new_hex_recording_can_be_owned_by_rune() {
+        assert!(started_recording(br#"{"version":6,"status":"done","changed":true}"#).is_ok());
+        assert!(started_recording(br#"{"version":6,"status":"done","changed":false}"#).is_err());
+        assert!(started_recording(br#"{"version":6,"status":"unchanged"}"#).is_err());
+        assert!(started_recording(br#"{"version":6,"status":"error"}"#).is_err());
     }
 }

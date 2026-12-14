@@ -285,6 +285,7 @@ impl State {
             return;
         };
         let provider = self.provider();
+        self.provider_menu = false;
         self.error = None;
         let stop = Arc::new(AtomicBool::new(false));
         self.auth = Some(stop.clone());
@@ -299,8 +300,13 @@ impl State {
                 }
                 Provider::Antigravity => antigravity::sign_in(&stop).map(|()| None),
             };
+            let account = (provider == Provider::ChatGpt)
+                .then(|| openai::account().ok().flatten());
             app.update(move |state, tx| {
                 state.auth = None;
+                if let Some(account) = account {
+                    state.chatgpt_account = account;
+                }
                 match result {
                     Ok(Some(account)) => state.chatgpt_account = Some(account),
                     Ok(None) => state.antigravity_connected = true,
@@ -342,6 +348,7 @@ impl State {
         }
         let thread = thread.clone();
         let prompt = self.composer.text.clone();
+        self.provider_menu = false;
         let stop = Arc::new(AtomicBool::new(false));
         self.turn = Some(Turn {
             prompt: prompt.clone(),
@@ -455,6 +462,7 @@ impl State {
         };
         match self.dictation {
             Dictation::Idle if self.idle() => {
+                self.provider_menu = false;
                 self.dictation = Dictation::Starting;
                 self.error = None;
                 let discard = Arc::new(AtomicBool::new(false));
@@ -467,6 +475,7 @@ impl State {
                                 Ok(()) => state.dictation = Dictation::Recording,
                                 Err(error) => {
                                     state.dictation = Dictation::Idle;
+                                    state.ignore_dictation = None;
                                     state.error = Some(error);
                                 }
                             }
@@ -482,13 +491,14 @@ impl State {
                 std::thread::spawn(move || {
                     let result = hex::stop(&token);
                     app.update(move |state, tx| {
-                        if state.dictation == Dictation::Transcribing {
+                        if !token.load(Ordering::Relaxed) {
                             match result {
                                 Ok(transcript) => state.insert_transcript(&transcript),
                                 Err(error) => state.error = Some(error),
                             }
                         }
                         state.dictation = Dictation::Idle;
+                        state.ignore_dictation = None;
                         state.snapshot();
                         tx.focus(COMPOSER, false);
                     });
@@ -499,9 +509,27 @@ impl State {
     }
 
     fn insert_transcript(&mut self, transcript: &str) {
-        if !transcript.trim().is_empty() {
-            self.composer.insert(transcript);
+        let transcript = transcript.trim();
+        if transcript.is_empty() {
+            return;
         }
+        let (start, end) = self.composer.range();
+        let needs_gap = |left: Option<char>, right: Option<char>| {
+            left.is_some_and(char::is_alphanumeric) && right.is_some_and(char::is_alphanumeric)
+        };
+        let before = needs_gap(
+            self.composer.text[..start].chars().next_back(),
+            transcript.chars().next(),
+        );
+        let after = needs_gap(
+            transcript.chars().next_back(),
+            self.composer.text[end..].chars().next(),
+        );
+        self.composer.insert(&format!(
+            "{}{transcript}{}",
+            if before { " " } else { "" },
+            if after { " " } else { "" },
+        ));
     }
 
     fn cancel_dictation(&mut self) {
@@ -516,6 +544,7 @@ impl State {
                     hex::cancel(&token);
                     app.update(|state, tx| {
                         state.dictation = Dictation::Idle;
+                        state.ignore_dictation = None;
                         tx.focus(COMPOSER, false);
                     });
                 });
@@ -651,9 +680,19 @@ mod tests {
         state.composer = TextEdit::new("Before after");
         state.composer.anchor = 7;
         state.composer.focus = 7;
-        state.insert_transcript("dictated ");
+        state.insert_transcript("dictated");
         state.insert_transcript("  ");
         assert_eq!(state.composer.text, "Before dictated after");
         assert!(state.turn.is_none());
+    }
+
+    #[test]
+    fn dictation_replaces_the_selection_and_respects_punctuation() {
+        let mut state = state();
+        state.composer = TextEdit::new("Ask again?");
+        state.composer.anchor = 9;
+        state.composer.focus = 4;
+        state.insert_transcript("  Hex  ");
+        assert_eq!(state.composer.text, "Ask Hex?");
     }
 }

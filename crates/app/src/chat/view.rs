@@ -220,20 +220,7 @@ fn provider_menu(state: &State, p: &Pal) -> El {
             .w_full(),
         );
     }
-    menu.child(
-        button(
-            "chat-mic",
-            "Dictate with Hex",
-            p,
-            false,
-            state.idle(),
-            |s, _| {
-                s.provider_menu = false;
-                s.dictate();
-            },
-        )
-        .w_full(),
-    )
+    menu
 }
 
 pub(super) fn draw(state: &State, cx: &mut Cx<State>) -> El {
@@ -370,7 +357,7 @@ pub(super) fn draw(state: &State, cx: &mut Cx<State>) -> El {
             .key("chat-send")
             .role("button")
             .label("Send message")
-            .help("Send message · Enter")
+            .help("Enter to send, Shift+Enter for a new line")
             .size(44.0, 44.0)
             .center()
             .radius(4.0)
@@ -407,6 +394,17 @@ pub(super) fn draw(state: &State, cx: &mut Cx<State>) -> El {
             |s, _| s.cancel_dictation(),
         )));
     }
+    let mut controls = row().gap(8.0).center_y().pt(8.0).pb(8.0);
+    if state.dictation == Dictation::Idle && state.turn.is_none() && state.auth.is_none() {
+        controls = controls.child(button(
+            "chat-mic",
+            "Dictate with Hex",
+            &p,
+            false,
+            state.idle(),
+            |s, _| s.dictate(),
+        ));
+    }
     let composer = row()
         .key("chat-composer-frame")
         .w_full()
@@ -419,7 +417,7 @@ pub(super) fn draw(state: &State, cx: &mut Cx<State>) -> El {
         .border_layout()
         .clip_rounded(4.0)
         .child(auto_grow(input, 3, 6).grow(1.0).min_w(0.0))
-        .child(col().pt(8.0).pb(8.0).child(send));
+        .child(controls.child(send));
     let mut window = row()
         .key("chat-window")
         .w_full()
@@ -429,6 +427,10 @@ pub(super) fn draw(state: &State, cx: &mut Cx<State>) -> El {
             if s.provider_menu && ev.key == Key::Escape {
                 s.provider_menu = false;
                 tx.focus("chat-provider", true);
+                return true;
+            }
+            if ev.key == Key::Escape && s.dictation != Dictation::Idle {
+                s.cancel_dictation();
                 return true;
             }
             false
