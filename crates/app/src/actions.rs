@@ -274,8 +274,13 @@ impl Core {
             }
             LauncherAction::OpenChat => {
                 self.hide_launcher();
-                crate::chat::open();
-                reply(id, Ok(None));
+                // Rune queues dynamic windows on the calling thread. Only the UI
+                // thread drains that queue, so open chat in the launcher update.
+                hub().launcher.update(move |state, _| {
+                    crate::chat::open();
+                    state.resolve(id, Ok(None));
+                    hub::drain_launcher(state);
+                });
             }
             LauncherAction::ResetWindowPosition => {
                 self.reset_window_positions();
